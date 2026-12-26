@@ -1,0 +1,30 @@
+{
+  "id": "superai-40",
+  "slug": "demucs-audiomix",
+  "name_en": "SuperAI StemMix Studio",
+  "name_zh": "SuperAI 音轨分离台",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio",
+    "stems",
+    "vocals",
+    "music",
+    "mixing",
+    "音轨分离",
+    "伴奏提取",
+    "混音"
+  ],
+  "summary_en": "Multi-stem music source separation studio splitting vocals, drums, bass, and accompaniment for clean remixing.",
+  "summary_zh": "高精度人声、伴奏、鼓点与贝斯多轨音频分离与混音工作台。",
+  "homepage": "https://superai.fan/plugins/demucs-audiomix",
+  "repository": "https://github.com/superai-fan/superai-40-demucs-audiomix",
+  "zero_trust_verified": true
+}
